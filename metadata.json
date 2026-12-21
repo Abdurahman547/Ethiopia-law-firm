@@ -1,0 +1,6 @@
+{
+  "name": "Nibemichael Law Firm",
+  "description": "Nibemichael Law Firm — Liberty & Justice. Your trusted legal partner in Dire Dawa offering multilingual legal guidance in English, Amharic, Afaan Oromo, and Somali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

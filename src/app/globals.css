@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), var(--font-ethiopic), system-ui, -apple-system, sans-serif;
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-accent-light: var(--brand-accent-light);
+  --color-brand-accent-dark: var(--brand-accent-dark);
+}
+
+:root {
+  --brand-primary: #081e3b;
+  --brand-secondary: #0c264a;
+  --brand-dark: #061830;
+  --brand-accent: #c6a15b;
+  --brand-accent-light: #d4af6a;
+  --brand-accent-dark: #9d7834;
+  --brand-cta-start: #e2c583;
+  --brand-cta-mid: #c6a15b;
+  --brand-cta-end: #b18b42;
+  --brand-cta-text: #081e3b;
+  --surface-light: #f8fafc;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+body {
+  background-color: #ffffff;
+  color: #0f172a;
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  max-width: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.btn-gold-metallic {
+  background: linear-gradient(
+    135deg,
+    var(--brand-cta-start) 0%,
+    var(--brand-cta-mid) 55%,
+    var(--brand-cta-end) 100%
+  );
+  color: var(--brand-cta-text);
+  box-shadow: 0 6px 20px color-mix(in srgb, var(--brand-accent) 28%, transparent);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-gold-metallic:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 26px color-mix(in srgb, var(--brand-accent) 38%, transparent);
+}
+
+.btn-gold-metallic:active {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
